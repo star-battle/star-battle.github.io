@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-15T20:39:08.977Z",
+  "generated": "2026-12-06T22:32:28.261Z",
   "tournaments": [
     {
       "id": "starbattle2025",
@@ -15,6 +15,11 @@
       "id": "sbr-monthly-2026-09",
       "date": "2026-09-12",
       "file": "tournament-2026-09-12.json"
+    },
+    {
+      "id": "sbr-monthly-2026-11",
+      "date": "2026-11-21",
+      "file": "tournament-2026-11-21.json"
     }
   ],
   "rewards": "player-rewards.json"

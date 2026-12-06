@@ -1,0 +1,399 @@
+{
+  "id": "sbr-monthly-2026-11",
+  "url": "https://starbattle.pro/tournaments/monthly-championship",
+  "date": "2026-11-21",
+  "teams": [
+    {
+      "name": "intruder",
+      "tag": "[5ints]",
+      "placement": 1,
+      "players": [
+        {
+          "handle": "2-S2-1-2739641",
+          "battletag": "yzc#4598",
+          "name": "yzc",
+          "rewards": [
+            "TF21"
+          ]
+        },
+        {
+          "handle": "2-S2-1-8336483",
+          "battletag": "loong#11765",
+          "name": "loong",
+          "rewards": [
+            "TF21"
+          ]
+        },
+        {
+          "handle": "2-S2-1-4936606",
+          "battletag": "Diaoyudao#3588",
+          "name": "Diaoyudao",
+          "rewards": [
+            "TF21"
+          ]
+        },
+        {
+          "handle": "2-S2-1-10128640",
+          "battletag": "Spitfire#31939",
+          "name": "Spitfire",
+          "rewards": [
+            "TF21"
+          ]
+        },
+        {
+          "handle": "2-S2-1-10408889",
+          "battletag": "nebula#13966",
+          "name": "nebula",
+          "rewards": [
+            "TF21"
+          ]
+        },
+        {
+          "handle": "2-S2-1-11312716",
+          "battletag": "fastruggle#2152",
+          "name": "LIUSUSU",
+          "rewards": [
+            "TF21"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Red Alert",
+      "tag": "[RA]",
+      "placement": 2,
+      "players": [
+        {
+          "handle": "2-S2-2-320919",
+          "battletag": "sanek#1598",
+          "name": "sanek",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-2-830839",
+          "battletag": "VeoRod#21101",
+          "name": "Veo",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-2-222566",
+          "battletag": "Kidnaper#21369",
+          "name": "Kidnaper",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-2-1837026",
+          "battletag": "Bionicle#21267",
+          "name": "Bio",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-2-939019",
+          "battletag": "Animosus#2960",
+          "name": "Animosus",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-2-2253572",
+          "battletag": "Severfl#2297",
+          "name": "BattleStar",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-2-662565",
+          "battletag": "SanyaWhite#2159",
+          "name": "SanyaWhite",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-2-2169811",
+          "battletag": "IDIM#21913",
+          "name": "IXIO",
+          "rewards": []
+        }
+      ]
+    },
+    {
+      "name": "Legacy Reborn",
+      "tag": "[Iegacy]",
+      "placement": 3,
+      "players": [
+        {
+          "handle": "2-S2-1-2739766",
+          "battletag": "LaptopPanda#1176",
+          "name": "LaptopPanda",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-8895147",
+          "battletag": "Simo1223#2697",
+          "name": "Neathraender",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-1-10045576",
+          "battletag": "Gratiskatze#221136",
+          "name": "Salvation",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-5195984",
+          "battletag": "Kmach#1345",
+          "name": "Kmach",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-1674601",
+          "battletag": "Seb#2685",
+          "name": "Seb",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-5771866",
+          "battletag": "Helveticano#1623",
+          "name": "Helvetiжazø",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-839462",
+          "battletag": "mrCAPSLOCK#2350",
+          "name": "mrCAPSLOCK",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-10228280",
+          "battletag": "TacticKiller#2153",
+          "name": "TacticKiller",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-8546679",
+          "battletag": "Drymarro#1849",
+          "name": "Drymarro",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-1-525313",
+          "battletag": "damus#21635",
+          "name": "damus",
+          "rewards": []
+        }
+      ]
+    },
+    {
+      "name": "Ravagers of Space",
+      "tag": "[rages]",
+      "placement": 4,
+      "players": [
+        {
+          "handle": "2-S2-1-3211988",
+          "battletag": "Chewbacca#2826",
+          "name": "Chewbacca",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-8279175",
+          "battletag": "schlachtvieh#21374",
+          "name": "unox",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-3839252",
+          "battletag": "Astronyt3#1486",
+          "name": "astronyte",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-1-1412126",
+          "battletag": "Griskar#2158",
+          "name": "TripppleG",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-7035651",
+          "battletag": "BeasTMoRaL#2843",
+          "name": "TheFirst",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-1-1045021",
+          "battletag": "Pringl#2495",
+          "name": "Pringl",
+          "rewards": []
+        }
+      ]
+    },
+    {
+      "name": "NSBO",
+      "tag": "[NSBO]",
+      "placement": 5,
+      "players": [
+        {
+          "handle": "2-S2-1-2789082",
+          "battletag": "RSS82#2637",
+          "name": "Redstar",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-1-2425539",
+          "battletag": "Jma#2119",
+          "name": "Jma",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-1902385",
+          "battletag": "Pallas#2686",
+          "name": "Hybrenet",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-1-2762428",
+          "battletag": "MyLife4Aiur#2951",
+          "name": "MyLife4Aiur",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-6963862",
+          "battletag": "Pornexus#11848",
+          "name": "Pornexus",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-1-8565537",
+          "battletag": "ShadowStorm#1159232",
+          "name": "ShadowStorm",
+          "rewards": []
+        }
+      ]
+    },
+    {
+      "name": "Freelancers",
+      "tag": "[FRLNC]",
+      "placement": 5,
+      "players": [
+        {
+          "handle": "2-S2-1-4440236",
+          "battletag": "Angelo#1856",
+          "name": "Angelo",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-1-9156301",
+          "battletag": "Harrogath#21705",
+          "name": "Harrogath",
+          "rewards": [
+            "TF16"
+          ]
+        },
+        {
+          "handle": "2-S2-1-4872671",
+          "battletag": "Zoran#21543",
+          "name": "ZorLord",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-9585369",
+          "battletag": "AMUDETASHYI#1765",
+          "name": "AMUDETASHYI",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-2608757",
+          "battletag": "Solaire#21833",
+          "name": "Solaire",
+          "rewards": []
+        }
+      ]
+    },
+    {
+      "name": "Wind of Unity",
+      "tag": "[Wind of Unity]",
+      "placement": 5,
+      "players": [
+        {
+          "handle": "2-S2-1-2785270",
+          "battletag": "XamcuH#1761",
+          "name": "XamcuH",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-2-158371",
+          "battletag": "Student#2768",
+          "name": "Student",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-890582",
+          "battletag": "Xirurg#2327",
+          "name": "Xirurg",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-2191647",
+          "battletag": "ТайныйКраб#24560",
+          "name": "Maestro",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-2-1235709",
+          "battletag": "zlo#22169",
+          "name": "Zlo",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-1952045",
+          "battletag": "Lokii#2900",
+          "name": "Lokii",
+          "rewards": []
+        }
+      ]
+    },
+    {
+      "name": "Mercenary",
+      "tag": "[Mercenary]",
+      "placement": 5,
+      "players": [
+        {
+          "handle": "2-S2-1-2086135",
+          "battletag": "AdmiralNova#2466",
+          "name": "AdmiralNova",
+          "rewards": []
+        },
+        {
+          "handle": "2-S2-1-6952145",
+          "battletag": "F4CK3RCUNT#2711",
+          "name": "EvilKorean",
+          "rewards": [
+            "TF16"
+          ]
+        }
+      ]
+    }
+  ]
+}
