@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T22:32:28.256Z",
-  "playerCount": 1673,
+  "generated": "2026-12-18T12:47:45.189Z",
+  "playerCount": 1672,
   "players": [
     {
       "name": "1-S2-1-103850",
@@ -7126,25 +7126,6 @@
       },
       "rewards": [
         "TF7"
-      ]
-    },
-    {
-      "name": "DesktopPanda",
-      "handle": "2-S2-1-10949121",
-      "battletag": "DesktopPanda#1675",
-      "placements": {
-        "T1": 0,
-        "T2": 0,
-        "T3": 0,
-        "T4": 0,
-        "T5": 0,
-        "RT1": 0,
-        "RT2": 1,
-        "RT3": 0,
-        "RT4": 0
-      },
-      "rewards": [
-        "TF16"
       ]
     },
     {
@@ -15205,7 +15186,8 @@
       "name": "LaptopPanda",
       "handle": [
         "1-S2-1-2258367",
-        "2-S2-1-2739766"
+        "2-S2-1-2739766",
+        "2-S2-1-10949121"
       ],
       "battletag": "LaptopPanda#1176",
       "placements": {
@@ -15215,7 +15197,7 @@
         "T4": 2,
         "T5": 10,
         "RT1": 1,
-        "RT2": 1,
+        "RT2": 2,
         "RT3": 1,
         "RT4": 0
       },
